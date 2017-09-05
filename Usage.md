@@ -1,4 +1,3 @@
-# Usage
 ## Simple usage
 There are two mandatory parameters: '-u' with the target URL and '-p' with the desired payload.
 
