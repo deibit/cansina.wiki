@@ -1,4 +1,3 @@
-# Payloads
 A payload is a simple list of resources Cansina will use to ask for. 
 
 There are tons of files with list resources ready to be used. A good example is [Daniel Miessler compilation](https://github.com/danielmiessler/SecLists).
