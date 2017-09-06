@@ -22,23 +22,11 @@ Set a proxy.
 
 `$ cansina.py -u <target> -p <payload> -Phttp://127.0.0.1:8080`
 
-### Basic authentication (-A)
-
-Manages basic authentication.
-
-`$ cansina.py -u <target> -p <payload> -A<user:password>`
-
 ### HEAD requests (-H)
 
 Make requests using HEAD HTTP method. Be aware size and content filtering and possibly other options won't work.
 
 `$ cansina.py -u <target> -p <payload> -H`
-
-### Cookies (-C)
-
-A set of cookies will be send in the requests. User the provided format: key:value,key:value,...
-
-`$ cansina.py -u <target> -p <payload> -C "JSESSIONID:blablabla,admin=1"
 
 ### Persistent connections (--persist)
 
