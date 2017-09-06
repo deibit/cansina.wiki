@@ -8,4 +8,4 @@ Manages basic authentication.
 
 A set of cookies will be send in the requests. User the provided format: key:value,key:value,...
 
-`$ cansina.py -u <target> -p <payload> -C "JSESSIONID:blablabla,admin=1"
+`$ cansina.py -u <target> -p <payload> -C "JSESSIONID:blablabla,admin=1"`
