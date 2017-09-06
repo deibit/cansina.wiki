@@ -7,13 +7,6 @@ It will start cansina with 4 threads and will ban 404 code responses from GET re
 
 This is a very basic shoot. A previous careful manual inspection is recommended in order to fine tuning arguments and reduce false positives.
 
-## -b Banning response codes
+You can also used the standard out using '-' in case you want to preprocess the payloads, for example sorting them or cat a couple of files:
 
-A list of unwanted HTTP Codes may be provided. Cansina will filter those response codes ignoring them.
-
-`$ cansina.py -u target_url -p payload_filename -b 404,400,500`
-
-
-
-
-
+`$ cat <payload.txt> | sort | cansina.py -u <target> -p -`
