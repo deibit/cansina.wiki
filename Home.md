@@ -1,4 +1,15 @@
-## Simple usage
+### Help by categories
+
+Options for add user/pass, cookie authentication, etc -> [Authentication](https://github.com/deibit/cansina/wiki/Authentication)
+
+Options for modifying request at HTTP level, like proxy, persistent connection, threads, personalized User-Agent, etc -> [Requests](https://github.com/deibit/cansina/wiki/Requests-and-connection-options)
+
+Options for processing payloads, like path recursion, adding an extension, inspect for a particular interesting content, etc -> [Payload](https://github.com/deibit/cansina/wiki/Payload-processing)
+
+Options for filtering responses, like skipping 403 code, nasty false 200 codes, list of sizes not interesting, etc -> [Filtering](https://github.com/deibit/cansina/wiki/Filtering-results)
+
+### Simple usage
+
 There are two mandatory parameters: '-u' with the target URL and '-p' with the desired payload.
 
 `$ cansina.py -u <target> -p <payload>`
