@@ -22,6 +22,12 @@ You can also used the standard out using '-' in case you want to preprocess the 
 
 `$ cat <payload.txt> | sort | cansina.py -u <target> -p -`
 
+### The Viewer
+
+**All your results will be stored in dir 'output' inside a sqlite file.**
+
+You have a convenient tool 'util/viewer.py' to browse/filter/output the content.
+
 ### Resume session
 
 Resume last interrupted session with all options and payload with former linenumber.
