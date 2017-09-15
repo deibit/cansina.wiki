@@ -8,6 +8,8 @@ Options for processing payloads, like path recursion, adding an extension, inspe
 
 Options for filtering responses, like skipping 403 code, nasty false 200 codes, list of sizes not interesting, etc -> [Filtering](https://github.com/deibit/cansina/wiki/Filtering-results)
 
+Options for modifying console output, like show content type or full path -> [Output](https://github.com/deibit/cansina/wiki/Output-options)
+
 ### Simple usage
 
 There are two mandatory parameters: '-u' with the target URL and '-p' with the desired payload.
