@@ -4,7 +4,7 @@ There are tons of files with list resources ready to be used. A good example is 
 
 Some list are dictionaries while others are focused on certain resources, for example Apache Server default files or the classic phpinfo.php from some PHP installations.
 
-### Multiple ways to asign payloads
+### Multiple ways to assign payloads
 
 Cansina can handle payloads in multiple forms:
 
