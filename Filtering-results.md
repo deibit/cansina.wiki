@@ -32,8 +32,4 @@ First, Cansina will try to make and remember a 404 response and will skip simila
 
 If the provided content is found it will be processed as a 404 Not Found page.
 
-### Show full path (--full-path)
 
-`$ cansina.py -u <target> -p <payload> --full-path`
-
-Instead of only resources, handle+domain+resource will be output if full path is desired.
