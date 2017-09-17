@@ -1,3 +1,9 @@
+### Disable redirects (--no-follow)
+
+Disable redirects
+
+`$ cansina.py -u <target> -p <payload> --no-follow`
+
 ### Threading (-t)
 
 Set the threading level. 4 by default.
