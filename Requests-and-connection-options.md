@@ -1,6 +1,6 @@
 ### Disable redirects (--no-follow)
 
-Disable redirects
+All 3xx codes will be treated as 404 results.
 
 `$ cansina.py -u <target> -p <payload> --no-follow`
 
