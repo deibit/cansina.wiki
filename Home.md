@@ -35,3 +35,9 @@ You have a convenient tool 'util/viewer.py' to browse/filter/output the content.
 Resume last interrupted session with all options and payload with former linenumber.
 
 `$ cansina.py -r <resume_file>`
+
+### Resume in certain line
+
+If your work finished suddenly or you just ctrl-c, give it the line number and cansina will start again in that place.
+
+`$ cansina.py -i <target> -p <payload> --line <n>`
