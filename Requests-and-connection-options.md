@@ -22,6 +22,12 @@ Set an alternative User-Agent string.
 
 `$ cansina.py -u <target> -p <payload> -a <user_agent_string>`
 
+### Custom headers (--headers)
+
+Set custom HTTP headers.
+
+`$ cansina.py -u <target> -p <payload> --headers Host=host.com,Etc=etc`
+
 ### Proxy (-P)
 
 Set a proxy.
