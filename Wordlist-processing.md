@@ -2,7 +2,7 @@
 
 `$ cansina.py -u <target> -p <wordlist> --recursive`
 
-Cansina will made multiple recursive requests on path components:
+Cansina will made multiple recursive requests on each path components:
 
 hxxp://target/path1/path2/path3/
 
@@ -20,6 +20,18 @@ Some wordlists does not have a particular extension, so you can instruct Cansina
 
 `$ cansina.py -u <target> -p <wordlist> -e asp,aspx,axd`
 
+### Remove extension (--strip-extension)
+
+The reverse condition of adding an extension. Removes the extension from words to try.
+
+`$ cansina.py -u <target> -p <wordlist> --strip-extension`
+
+### Only alphanumeric words (--alpha)
+
+Will only make requests on alphanumeric words, rest is discarded.
+
+`$ cansina.py -u <target> -p <wordlist> --ascii`
+
 ### Prefixing, infix or postfix content ('***')
 
 This is useful when a URL pattern is observable. Cansina will substitute the '***' with the provided wordlist. Some sites employ a static scheme, for example: admin_loging.php, admin_panel.php, admin_list.php...
@@ -34,7 +46,7 @@ Just make every wordlist UPPERCASE.
 
 ### Capitalize all requests (--capitalize)
 
-Just make every word Capitalized.
+Just make every word **Capitalized**.
 
 `$ cansina.py -u <target> -p <wordlist> --capitalize`
 
