@@ -10,12 +10,12 @@ Cansina can handle wordlists in multiple forms:
 
 **A single file containing resources to ask for. This is the simplest case:**
 
-`$ cansina.py -u <target> -p <single_file>`
+`$ cansina -u <target> -p <single_file>`
 
 
 **A file listing to other files. You MUST name it with extension '.wordlist':**
 
-`$ cansina.py -u <target> -p <single_file_with_extension.wordlist>`
+`$ cansina -u <target> -p <single_file_with_extension.wordlist>`
 
 This is perfect for organizing your wordlists, for example, list to "cansining" a LAMP platform:
 
@@ -27,8 +27,8 @@ This is perfect for organizing your wordlists, for example, list to "cansining" 
 
 **A single directory. This way you can load an entire directory (only .txt files)**
 
-`$ cansina.py -u <target> -p <directory>`
+`$ cansina -u <target> -p <directory>`
 
 **Don't forget -R option. Cansina will do a robot.txt interception**
 
-`$ cansina.py -u <target> -R`
+`$ cansina -u <target> -R`
