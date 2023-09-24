@@ -1,3 +1,17 @@
+### Install
+
+`$ pip install cansina`
+
+If you want to try cansina in a separate virtual environment just create it before instalation:
+
+`$ python3 -m venv venv`
+
+Activate environment
+
+`$ source venv/bin/activate`
+
+Now just install as above.
+
 ### Help by categories
 
 Options for add user/pass, cookie authentication, etc -> [Authentication](https://github.com/deibit/cansina/wiki/Authentication)
